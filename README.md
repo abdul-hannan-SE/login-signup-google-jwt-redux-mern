@@ -1,7 +1,7 @@
 # 🔐 MERN Authentication System (Login & Sign Up with JWT & Redux)
 
 A complete **authentication system** built with the **MERN stack (MongoDB, Express, React, Node.js)** and **Redux** for state management. This project demonstrates secure login and signup functionality using **JWT authentication** without relying on local storage.
-
+<img width="1867" height="869" alt="Image" src="https://github.com/user-attachments/assets/17c84ed9-1f20-4beb-bd1c-0ab911c681bb" />
 ---
 
 ## 🚀 Features
